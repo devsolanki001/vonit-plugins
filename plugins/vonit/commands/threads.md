@@ -1,5 +1,5 @@
 ---
-description: Your threads in Vonit, from every agent - /vonit:threads lists them, /vonit:threads <words> searches, /vonit:threads <number> opens one here, /vonit:threads <number> codex opens it in Codex
+description: Your threads in Vonit, from every agent - the same words everywhere - vonit threads lists them, vonit threads <words> searches, vonit open <number> opens one here, vonit open <number> codex opens it in Codex (/vonit:threads works too)
 allowed-tools: Bash(vonit-connector thread open:*)
 ---
 
@@ -10,4 +10,4 @@ older.
 Do not run anything. Tell the person, in one line, to update the Vonit plugin
 and the Connector (Windows `irm https://vonit.io/connect.ps1 | iex`, Mac or
 Linux `curl -fsSL https://vonit.io/connect.sh | sh`), and that in a terminal
-`vonit-connector thread open` lists and opens their threads.
+`vonit threads` and `vonit open <number>` list and open their threads.
